@@ -1,0 +1,23 @@
+{
+  "name": "physical-ai-textbook",
+  "version": "1.0.0",
+  "description": "A Docusaurus textbook site for Physical AI and Humanoid Robotics",
+  "main": "index.js",
+  "scripts": {
+    "start": "docusaurus start",
+    "build": "docusaurus build",
+    "serve": "docusaurus serve",
+    "deploy": "docusaurus deploy"
+  },
+  "keywords": ["docusaurus", "physical ai", "robotics"],
+  "author": "Suhaira",
+  "license": "MIT",
+  "dependencies": {
+    "@docusaurus/core": "^3.9.2",
+    "@docusaurus/preset-classic": "^3.9.2",
+    "@types/node": "^24.10.2",
+    "dotenv": "^17.2.3",
+    "prism-react-renderer": "^2.4.1",
+    "typescript": "^5.9.3"
+  }
+}
